@@ -1,10 +1,11 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class MoedaAlvo : MonoBehaviour
 {
     public enum TipoMoeda { Pequena, Grande }
 
-    [Header("ID Único na Fase (Ex: F1_M01)")]
+    [Header("ID Único na Fase (Gerado automaticamente se vazio)")]
     public string idUnicoMoeda;
 
     [Header("Configuração")]
@@ -27,12 +28,26 @@ public class MoedaAlvo : MonoBehaviour
 
     private void Awake()
     {
+        GerarIdAutomaticoSeVazio();
         AplicarConfiguracaoTipo();
     }
 
     private void OnValidate()
     {
+        GerarIdAutomaticoSeVazio();
         AplicarConfiguracaoTipo();
+    }
+
+    private void GerarIdAutomaticoSeVazio()
+    {
+        if (!string.IsNullOrEmpty(idUnicoMoeda)) return;
+
+        // Só gera se o objeto estiver realmente dentro de uma cena (evita gerar no Prefab base)
+        if (!gameObject.scene.IsValid() || string.IsNullOrEmpty(gameObject.scene.name)) return;
+
+        Vector3 pos = transform.position;
+        string cena = gameObject.scene.name;
+        idUnicoMoeda = $"{cena}_{gameObject.name}_{pos.x:F1}_{pos.y:F1}_{pos.z:F1}";
     }
 
     private void AplicarConfiguracaoTipo()

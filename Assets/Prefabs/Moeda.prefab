@@ -128,7 +128,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 72fad347c8e67f546b1b57b4cb5176f6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Moeda
-  idUnicoMoeda: 
+  idUnicoMoeda: F1_M01
   tipo: 0
   velocidadeRotacao: 90
   escalaPequena: {x: 1, y: 0.3, z: 1}
