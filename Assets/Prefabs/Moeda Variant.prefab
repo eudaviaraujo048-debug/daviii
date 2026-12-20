@@ -55,15 +55,15 @@ PrefabInstance:
     - target: {fileID: 3129408084705222072, guid: 756050b9c614e82408cab7903730c351, type: 3}
       propertyPath: materialGrande
       value: 
-      objectReference: {fileID: 2100000, guid: e73a58f6e2794ae7b1b7e50b7fb811b0, type: 2}
+      objectReference: {fileID: 2100000, guid: e1f120a5df9b62245b0ad514d8715562, type: 2}
     - target: {fileID: 3129408084705222072, guid: 756050b9c614e82408cab7903730c351, type: 3}
       propertyPath: materialPequena
       value: 
-      objectReference: {fileID: 2100000, guid: d9d0740fac4537f4083d0b920abbf3fd, type: 2}
+      objectReference: {fileID: 2100000, guid: faec9c705bd8d4f888f43c587891a445, type: 2}
     - target: {fileID: 7406106865845279304, guid: 756050b9c614e82408cab7903730c351, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: d9d0740fac4537f4083d0b920abbf3fd, type: 2}
+      objectReference: {fileID: 2100000, guid: faec9c705bd8d4f888f43c587891a445, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
