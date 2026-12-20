@@ -69,7 +69,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: faec9c705bd8d4f888f43c587891a445, type: 2}
+  - {fileID: 2100000, guid: d9d0740fac4537f4083d0b920abbf3fd, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -133,8 +133,8 @@ MonoBehaviour:
   velocidadeRotacao: 90
   escalaPequena: {x: 1, y: 0.3, z: 1}
   escalaGrande: {x: 1.6, y: 0.48, z: 1.6}
-  materialPequena: {fileID: 2100000, guid: faec9c705bd8d4f888f43c587891a445, type: 2}
-  materialGrande: {fileID: 2100000, guid: 52bc4fd1a5f5286489250022bbe3cda8, type: 2}
+  materialPequena: {fileID: 2100000, guid: d9d0740fac4537f4083d0b920abbf3fd, type: 2}
+  materialGrande: {fileID: 2100000, guid: e73a58f6e2794ae7b1b7e50b7fb811b0, type: 2}
 --- !u!114 &5988037697708592567
 MonoBehaviour:
   m_ObjectHideFlags: 0
